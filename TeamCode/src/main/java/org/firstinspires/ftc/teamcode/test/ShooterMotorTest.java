@@ -5,7 +5,7 @@ import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 
 @TeleOp(group="TeleOp")
-public class ShooterTesting extends LinearOpMode {
+public class ShooterMotorTest extends LinearOpMode {
     private DcMotor leftFront;
     private DcMotor slide2;
 
